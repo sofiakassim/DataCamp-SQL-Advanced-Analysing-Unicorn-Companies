@@ -1,4 +1,4 @@
-# DataCamp-SQL-Advanced-Analysing-Unicorn-Companies
+# Analysing-Unicorn-Companies
 Link to Workbook: https://www.datacamp.com/datalab/w/3e89e38a-77b9-42b3-9050-e3de7867d2d3/edit
 Using SQL to find out how many companies reached a valuation of over $1 billion across different industries between 2019 and 2021
 
@@ -86,3 +86,14 @@ WHERE year IN ('2019', '2020', '2021')
 GROUP BY industry, num_unicorns, year
 ORDER BY year DESC, num_unicorns DESC
 ```
+|industry|year|num_unicorns|average_valuation_billions|
+|-|-|-|-|
+0|Fintech|2021|138|2.75|
+1|Internet software & services|2021|119|2.15|
+2|E-commerce & direct-to-consumer|2021|47|2.47|
+3|Internet software & services|2020|20|4.35|
+4|E-commerce & direct-to-consumer|2020|16|4.00|
+5|Fintech|2020|15|4.33|
+6|Fintech|2019|20|6.80|
+7|Internet software & services|2019|13|4.23|
+8|E-commerce & direct-to-consumer|2019|12|2.58|

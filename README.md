@@ -1,6 +1,6 @@
 # Analysing-Unicorn-Companies
 Link to Workbook: https://www.datacamp.com/datalab/w/3e89e38a-77b9-42b3-9050-e3de7867d2d3/edit
-#Using SQL to find out how many companies reached a valuation of over $1 billion across different industries between 2019 and 2021
+# Using SQL to find out how many companies reached a valuation of over $1 billion across different industries between 2019 and 2021
 
 ![Hand with calculator](calculator.jpg)
 
